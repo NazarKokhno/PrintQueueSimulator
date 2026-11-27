@@ -150,6 +150,7 @@
   <ItemGroup>
     <ClInclude Include="Client.h" />
     <ClInclude Include="PrintJob.h" />
+    <ClInclude Include="PrintRecord.h" />
     <ClInclude Include="PriorityQueue.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />

@@ -3,6 +3,7 @@
 
 class Client
 {
+private:
 	std::string name;
 	int id;
 	static int IDCount;

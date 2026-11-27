@@ -1,6 +1,6 @@
 #include "Client.h"
 
-Client::Client(std::string name = "NoInfo")
+Client::Client(std::string name)
 	: name(name), id(++IDCount) {}
 
 int Client::GetID() const

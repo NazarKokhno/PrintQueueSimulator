@@ -4,9 +4,11 @@
 
 class PrintJob
 {
+private:
 	const Client& client;
 	std::string documentName;
 	int priority;
+
 public:
 	PrintJob(const Client& client, std::string documentName, int priority);
 	
