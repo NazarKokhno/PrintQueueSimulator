@@ -1,6 +1,7 @@
 #pragma once
 #include <stdexcept>
 #include <iostream>
+
 template <typename T>
 class Queue
 {
@@ -28,7 +29,7 @@ public:
     int size() const;
     void clear();
 
-    void show();
+    void show() const;
 };
 
 template <typename T>
@@ -53,13 +54,10 @@ Queue<T>::Queue(const Queue& other)
 {
     MaxSize = other.MaxSize;
     Count = other.Count;
-
     Elements = new T[MaxSize];
 
     for (int i = 0; i < Count; i++)
-    {
         Elements[i] = other.Elements[i];
-    }
 }
 
 template <typename T>
@@ -71,12 +69,9 @@ Queue<T>& Queue<T>::operator=(const Queue& other)
     T* newElements = new T[other.MaxSize];
 
     for (int i = 0; i < other.Count; i++)
-    {
         newElements[i] = other.Elements[i];
-    }
 
     delete[] Elements;
-
     Elements = newElements;
     MaxSize = other.MaxSize;
     Count = other.Count;
@@ -114,12 +109,9 @@ T Queue<T>::pop()
     T temp = Elements[0];
 
     for (int i = 1; i < Count; i++)
-    {
         Elements[i - 1] = Elements[i];
-    }
 
     Count--;
-
     return temp;
 }
 
@@ -151,4 +143,11 @@ template <typename T>
 void Queue<T>::clear()
 {
     Count = 0;
+}
+
+template <typename T>
+void Queue<T>::show() const
+{
+    for (int i = 0; i < Count; i++)
+        std::cout << Elements[i] << "\n";
 }

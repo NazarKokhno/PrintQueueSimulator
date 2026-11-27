@@ -26,3 +26,12 @@ int PrintJob::GetPriority() const
 {
     return priority;
 }
+
+std::ostream& operator<<(std::ostream& output, const PrintJob& job)
+{
+    output << job.GetClientName()
+        << " - " << job.GetDocumentName()
+        << " - priority: " << job.GetPriority();
+
+    return output;
+}

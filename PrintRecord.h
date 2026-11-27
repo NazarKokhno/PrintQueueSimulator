@@ -1,4 +1,5 @@
 #pragma once
+#include <ostream>
 #include <string>
 
 class PrintRecord
@@ -10,6 +11,7 @@ private:
     std::string printTime;
 
 public:
+    PrintRecord() = default;
     PrintRecord(int clientID, std::string clientName,
         std::string documentName, std::string printTime);
 
@@ -18,3 +20,5 @@ public:
     std::string GetDocumentName() const;
     std::string GetPrintTime() const;
 };
+
+std::ostream& operator<<(std::ostream& output, const PrintRecord& record);

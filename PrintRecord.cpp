@@ -26,3 +26,13 @@ std::string PrintRecord::GetPrintTime() const
 {
 	return printTime;
 }
+
+std::ostream& operator<<(std::ostream& output, const PrintRecord& record)
+{
+	output << record.GetClientID()
+		<< " - " << record.GetClientName()
+		<< " - " << record.GetDocumentName()
+		<< " - " << record.GetPrintTime();
+
+	return output;
+}

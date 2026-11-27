@@ -9,6 +9,11 @@ class Printer
 private:
     QueuePriority<PrintJob> jobQueue;
     Queue<PrintRecord> printHistory;
-public:
 
+public:
+    Printer(int queueSize, int historySize);
+    void AddJob(const PrintJob& job);
+    void ShowQueue() const;
+    void PrintNext();
+    void ShowHistory() const;
 };

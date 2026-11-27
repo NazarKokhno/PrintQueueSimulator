@@ -48,14 +48,12 @@ QueuePriority<T>::~QueuePriority()
 template <typename T>
 void QueuePriority<T>::Show() const
 {
-	std::cout << "\n-----------------------------------\n";
 
 	for (int i = 0; i < QueueLength; i++)
 	{
-		std::cout << Wait[i] << " - " << Pri[i] << "\n\n";
+		std::cout << Wait[i] << " - " << Pri[i] << '\n';
 	}
 
-	std::cout << "\n-----------------------------------\n";
 }
 
 template <typename T>
