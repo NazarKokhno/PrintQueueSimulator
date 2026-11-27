@@ -1,13 +1,7 @@
 #include "Client.h"
 
-Client::Client(std::string name)
-	: name(name), id(++IDCount)
-{
-
-}
-
-Client::Client(const Client& other)
-	: name(other.name), id(++IDCount) {}
+Client::Client(std::string name = "NoInfo")
+	: name(name), id(++IDCount) {}
 
 int Client::GetID() const
 {

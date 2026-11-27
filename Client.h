@@ -8,9 +8,10 @@ class Client
 	static int IDCount;
 
 public:
-	Client(std::string name);
-	Client(const Client& other);
-
+	Client(std::string name = "NoInfo");
+	Client(const Client& other) = delete;
+	Client& operator=(const Client& other) = delete;
+	
 	int GetID() const;
 	std::string GetName() const;
 };
