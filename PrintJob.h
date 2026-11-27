@@ -5,20 +5,18 @@
 class PrintJob
 {
 private:
-	const Client& client;
-	std::string documentName;
-	int priority;
+    int clientID = 0;
+    std::string clientName;
+    std::string documentName;
+    int priority = 0;
 
 public:
-	PrintJob(const Client& client, std::string documentName, int priority);
-	
-	PrintJob(const PrintJob& other) = delete;
-	PrintJob& operator=(const PrintJob& other) = delete;
-	
-	const Client& GetClient() const;
-	
-	std::string GetDocumentName() const;
-	
-	int GetPriority() const;
-	
+    PrintJob() = default;
+
+    PrintJob(const Client& client, std::string documentName, int priority);
+
+    int GetClientID() const;
+    std::string GetClientName() const;
+    std::string GetDocumentName() const;
+    int GetPriority() const;
 };

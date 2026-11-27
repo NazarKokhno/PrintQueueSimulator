@@ -1,11 +1,20 @@
 #include "PrintJob.h"
 
 PrintJob::PrintJob(const Client& client, std::string documentName, int priority)
-    : client(client), documentName(documentName), priority(priority) {}
+    : clientID(client.GetID()),
+    clientName(client.GetName()),
+    documentName(documentName),
+    priority(priority)
+{}
 
-const Client& PrintJob::GetClient() const
+int PrintJob::GetClientID() const
 {
-    return client;
+    return clientID;
+}
+
+std::string PrintJob::GetClientName() const
+{
+    return clientName;
 }
 
 std::string PrintJob::GetDocumentName() const

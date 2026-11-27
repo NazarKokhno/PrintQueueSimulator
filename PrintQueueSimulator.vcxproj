@@ -149,9 +149,10 @@
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Client.h" />
+    <ClInclude Include="Printer.h" />
     <ClInclude Include="PrintJob.h" />
     <ClInclude Include="PrintRecord.h" />
-    <ClInclude Include="PriorityQueue.h" />
+    <ClInclude Include="QueuePriority.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
